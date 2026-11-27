@@ -2,7 +2,7 @@
   "name": "blyx-dock-appointments",
   "displayName": "Dock Appointments for Blyx",
   "publisher": "RahulChaube",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Keep a loading bay available until its booked arrival time and account for late arrivals.",
   "license": "MIT",
   "engines": {

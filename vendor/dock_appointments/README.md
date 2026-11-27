@@ -2,7 +2,9 @@
 
 Keep a loading bay available until its booked arrival time and account for late arrivals.
 
-Logistics, utilities and production · framework · 0.1.1
+Logistics, utilities and production · framework · 0.1.2
+
+Framework bird: Red-billed tropicbird.
 
 ## Drive the workflow
 
@@ -31,10 +33,10 @@ blyxc native-run main.blyx -- book 20 arrive 27 depart 0
 ## Try the published project
 
 ```sh
-nest demo dock_appointments@0.1.1
+nest demo dock_appointments@0.1.2
 blyxc native-run dock_appointments-demo/main.blyx
 ```
 
-Install with `nest add dock_appointments@0.1.1` and import `vendor::dock_appointments::dock_appointments`.
+Install with `nest add dock_appointments@0.1.2` and import `vendor::dock_appointments::dock_appointments`.
 
 Maintained by Rahul Chaube. [Blyx](https://www.blyx-lang.space) · [GitHub](https://github.com/Rahulchaube1) · [LinkedIn](https://www.linkedin.com/in/rahulchaube1) · [Sponsor](https://github.com/sponsors/Rahulchaube1)
