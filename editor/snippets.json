@@ -1,0 +1,27 @@
+{
+  "dock_appointments_start": {
+    "prefix": "dock_appointments_start",
+    "body": "dock_appointments_start()",
+    "description": "Dock Appointments \u00b7 Keep a loading bay available until its booked arrival time and account for late arrivals."
+  },
+  "dock_appointments_step": {
+    "prefix": "dock_appointments_step",
+    "body": "dock_appointments_step(${1:snapshot}, ${2:event}, ${3:value})",
+    "description": "Dock Appointments \u00b7 Keep a loading bay available until its booked arrival time and account for late arrivals."
+  },
+  "dock_appointments_command": {
+    "prefix": "dock_appointments_command",
+    "body": "dock_appointments_command(${1:snapshot})",
+    "description": "Dock Appointments \u00b7 Keep a loading bay available until its booked arrival time and account for late arrivals."
+  },
+  "dock_appointments_replay": {
+    "prefix": "dock_appointments_replay",
+    "body": "dock_appointments_replay(${1:events}, ${2:values})",
+    "description": "Dock Appointments \u00b7 Keep a loading bay available until its booked arrival time and account for late arrivals."
+  },
+  "Import dock_appointments": {
+    "prefix": "use_dock_appointments",
+    "body": "use vendor::dock_appointments::dock_appointments;",
+    "description": "Import the installed Dock Appointments module"
+  }
+}

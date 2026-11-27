@@ -1,0 +1,30 @@
+use std::cli;
+use vendor::dock_appointments::dock_appointments;
+
+fn main() {
+    let mut state = dock_appointments_start();
+    state = dock_appointments_step(state, "book", 20.0);
+    println!(dock_appointments_command(state));
+    state = dock_appointments_step(state, "arrive", 27.0);
+    println!(dock_appointments_command(state));
+    state = dock_appointments_step(state, "depart", 0.0);
+    println!(dock_appointments_command(state));
+    println!(len(dock_appointments_step([], "bad", 0.0)));
+    println!(dock_appointments_command(dock_appointments_step(dock_appointments_start(), "unrecognized", 0.0)));
+    println!(len(dock_appointments_replay(args_new(), [1])));
+    let mut events = args_new();
+    events = args_push(events, "book");
+    events = args_push(events, "arrive");
+    events = args_push(events, "depart");
+    println!(dock_appointments_command(dock_appointments_replay(events, [20, 27, 0])));
+    let branch_0 = dock_appointments_step([0, 0, 0], "book", 1.0);
+    println!(at(branch_0, 0) == 1.0 && at(branch_0, 1) == 1.0 && dock_appointments_command(branch_0) == "reserve_dock");
+    let branch_1 = dock_appointments_step([1, 0, 0], "arrive", 0.0);
+    println!(at(branch_1, 0) == 2.0 && at(branch_1, 1) == 0.0 && dock_appointments_command(branch_1) == "admit_ontime");
+    let branch_2 = dock_appointments_step([1, 0, 0], "arrive", 1.0);
+    println!(at(branch_2, 0) == 2.0 && at(branch_2, 1) == 1.0 && dock_appointments_command(branch_2) == "record_lateness");
+    let branch_3 = dock_appointments_step([1, 0, 0], "cancel", 0.0);
+    println!(at(branch_3, 0) == 0.0 && at(branch_3, 1) == 0.0 && dock_appointments_command(branch_3) == "free_dock");
+    let branch_4 = dock_appointments_step([2, 0, 0], "depart", 0.0);
+    println!(at(branch_4, 0) == 0.0 && at(branch_4, 1) == 0.0 && dock_appointments_command(branch_4) == "free_dock");
+}
