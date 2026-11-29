@@ -8,6 +8,9 @@ Logistics, utilities and production · framework · 0.1.2
 
 Framework bird: Red-billed tropicbird.
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-dock-appointments](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-dock-appointments.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-dock-appointments)
+
 ## Drive the workflow
 
 Start with `dock_appointments_start()`. For each event call `dock_appointments_step(snapshot, event, value)`, persist the returned snapshot, and dispatch `dock_appointments_command(snapshot)` to your application’s adapter. The host owns I/O, event ordering, duplicate detection and durable command delivery. A matching event produces one command. Rejected events retain the phase and saved quantity. An invalid snapshot yields an empty vector.
