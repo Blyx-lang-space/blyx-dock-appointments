@@ -1,0 +1,16 @@
+use std::cli;
+use window;
+use dock_appointments;
+
+fn main() {
+    let initial = dock_appointments_cursor();
+    let first = dock_appointments_replay_window(initial, 0, args_push(args_new(), "book"), [20.0]);
+    let remaining = args_push(args_push(args_push(args_new(), "book"), "arrive"), "depart");
+    let values = [20.0, 27.0, 0.0];
+    let finished = dock_appointments_replay_window(first, 0, remaining, values);
+    let repeated = dock_appointments_replay_window(finished, 0, remaining, values);
+    println!(at(first, 1));
+    println!(at(finished, 1));
+    println!(at(repeated, 1));
+    println!(dock_appointments_command([at(repeated, 2), at(repeated, 3), at(repeated, 4)]));
+}
